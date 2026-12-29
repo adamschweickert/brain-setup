@@ -1,0 +1,17 @@
+# What's new in AI Brain
+
+Newest at the top.
+
+## 1.0.0 (December 29, 2026)
+
+The first version of AI Brain.
+
+**New**
+
+- **Your AI Brain:** a folder of notes on your own computer that Claude reads before it helps you.
+- **LEARN:** every night, it reads your day, saves what matters, and keeps your to-do list current.
+- **TODAY:** every workday morning, it shows your meetings, the emails that need you, and three things to start on. Then you work through them together.
+- **OPTIMIZE:** every Friday, it fills in what's missing and checks that everything works.
+- **It learns how you work.** Correct Claude once, and it remembers.
+- **It saves why you decided.** After a big decision, Claude asks what made you go that way, while you still remember.
+- **It finds work it could take off your plate.** You build each job together, and you decide how it works.
